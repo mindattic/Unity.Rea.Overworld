@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Overworld",
+  "kind": "game",
+  "tagline": "Lead a party of three across a world that keeps its own time.",
+  "summary": "A Unity 6 rebuild of Overworld, a 2006 VB.NET and DirectX 9 top-down RPG prototype: a mouse-led party, a clock where a real second is a game minute, a one-line script language behind every item and quest, and stamina-gauge battles run from a ring menu.",
+  "pitchTitle": "A small world with a lot going on",
+  "pitch": [
+    "Hold the right mouse button and Chrono heads for the cursor, walking when it is near and running when it is far, with Belmont and Flagg falling in behind. Push the cursor to the screen's edge to scroll, roll the wheel to zoom, and the camera eases back onto your leader as he moves.",
+    "The world runs on its own clock. One real second is one game minute, starting at 9:00 AM on Terraday, Frostfall 1, 64 CE. The light fades toward evening red, night blue and morning white; heroes tire, rest, sleep through the night and wake restored. Snow, rain, falling leaves or a dust storm drift across the map, with clouds and hot-air balloons overhead.",
+    "Underneath it all is a tiny script language. `CHANGE HERO HP +10 | CHANGE TIME HOUR 22` is how every herb, book, rune and quest reward is written, and a tilde console lets you type it live. When a fight starts, there is no initiative roll: the stamina gauge that powers running becomes your turn timer, spent from a ring menu of Move, End, Skill, Item and Attack around the active hero."
+  ],
+  "audience": [
+    { "title": "Classic RPG fans", "text": "A party, a pack, quests from a farmer, books to read and a day-night cycle, in the spirit of mid-2000s hobby RPGs." },
+    { "title": "Players who like to wander", "text": "372 pickups scattered across the world, herbs and crops that grow back, and weather you can change on a key." },
+    { "title": "Tinkerers", "text": "Open the console and rewrite the world with one-line scripts: heal a hero, skip to night, send a hero walking anywhere." },
+    { "title": "Unity developers", "text": "A detailed rebuild of a DirectX-era engine on an engine-free fixed 60 Hz Core with command-and-event state." }
+  ],
+  "features": [
+    { "title": "A mouse-led party", "text": "Hold the right button to walk or run toward the cursor; the other two heroes follow, and `[` and `]` or a click choose the leader." },
+    { "title": "A living clock", "text": "A minute a second, with Morning, Day, Evening and Night tinting the world and each period's name drifting down as it begins." },
+    { "title": "Vitals, rest and sleep", "text": "Health, mana and stamina rise and fall as you stand, kneel, run or are poisoned; lie down and sleep to skip hours and recover." },
+    { "title": "372 pickups and a real pack", "text": "Herbs, crops, coins, satchels, books, a sword and a rune; an inventory with weight, a quick bar, drops, and an overburdened state." },
+    { "title": "The script console", "text": "Type the original's script language live; every item effect and quest reward runs through the same interpreter." },
+    { "title": "Farmer Brinn's quests", "text": "Main quests and subquests with objectives marked on the map, experience on every objective, and a quest screen to track them." },
+    { "title": "Five readable books", "text": "Open each book in its own cover and lettering, two pages at a time, numbered in Roman." },
+    { "title": "Weather and sky", "text": "Snow, rain, clear skies, falling leaves and a dust storm, with drifting clouds and hot-air balloons over the world." },
+    { "title": "Ring-menu battles", "text": "Stamina is the turn gauge: Move, End, Skill, Item and Attack circle the active hero, with move and attack ranges drawn on the ground." }
+  ],
+  "stepsTitle": "A day in the Overworld",
+  "steps": [
+    { "title": "Set out", "text": "Lead the party across the grid of painted tiles, collecting what you find along the way." },
+    { "title": "Take a quest", "text": "Work through Farmer Brinn's fields, completing objectives and earning experience." },
+    { "title": "Fight", "text": "Press End to draw weapons and spend each hero's stamina gauge from the ring menu." },
+    { "title": "Rest", "text": "When night falls and stamina runs low, lie down and sleep until morning." }
+  ],
+  "quickstart": {
+    "title": "Build and play it",
+    "text": "Needs Unity 6000.4.3f1. `play.ps1` builds the Windows player headless when needed and launches it.",
+    "lang": "powershell",
+    "code": "git clone https://github.com/mindattic/Unity.Rea.Overworld.git\ncd Unity.Rea.Overworld\n.\\play.ps1 -Sound"
+  },
+  "stack": ["Unity 6", "C#", "URP", "Input System", "NUnit"],
+  "ecosystem": {
+    "text": [
+      "Overworld is one of MindAttic's Unity.Rea games: faithful Unity 6 resurrections of older prototypes, rebuilt with an engine-free tested Core and content as data, keeping the original's play and fixing only its bugs.",
+      "Its online mode, where each joining player leads a hero of their own, runs on the shared Unity.Multiplayer kit."
+    ],
+    "related": [
+      { "name": "Unity.Multiplayer", "text": "Host, join and the lobby" },
+      { "name": "Unity.Shared", "text": "Profiles and settings" },
+      { "name": "Unity.Rea.Chain", "text": "Another DirectX-era prototype, rebuilt in Unity" },
+      { "name": "Unity.Rea.ProjectVania", "text": "An XNA platformer sandbox, rebuilt the same way" }
+    ]
+  },
+  "status": {
+    "stage": "Active development",
+    "headline": "The world plays; confirming the Release build",
+    "text": "Movement, the party, the clock and light, vitals and rest, pickups and the pack, scripts, quests, books, weather and battle mode all play in the rebuild. Online play is in, with drawing a joined player's full screen still to come. The milestone is a deployed Windows Release player played end to end.",
+    "milestone": "A faithful, playable Windows Release build: walk the world, use items, run Farmer Brinn's quests, fight a battle, sleep through the night."
+  },
+  "callToAction": "Set out at nine o'clock sharp"
+}
