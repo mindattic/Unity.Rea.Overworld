@@ -31,6 +31,7 @@ A Unity 6 rebuild of the 2006 VB.NET / DirectX 9 *Overworld* prototype: a mouse-
 | 800 | U.OVW-T112 Windows release | Players deployed on R:, owner sign-off | U.OVW-T113 Players on R: (890), U.OVW-T114 Owner sign-off (880) |
 
 ## 5. Out of scope (not before this milestone)
+Permanent exclusions are the **Never in the product** list in `docs/SPEC.md` §2.2; online verification is the next milestone, MS-142.
 - Any change or improvement to gameplay, controls feel or content: the owner rule is resurrect the original faithfully and fix bugs only.
 - Online play beyond what is already wired (the WorldMirror client view).
 - New quests, areas or battle systems the prototype never had.
@@ -44,3 +45,4 @@ A Unity 6 rebuild of the 2006 VB.NET / DirectX 9 *Overworld* prototype: a mouse-
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/BIBLE/RECONSTRUCTION/tickets; Legion vote: Approve, plurality quorum reached, 7/9 voters answered, all Approve; no dissent (the rest had no provider key).
 - Triage: 2 open -> done 0, duplicate 0, wont-do 0, kept 2 (U.OVW-T105 bughunt reworded to a bounded task); new tasks 2 (Release play-through, owner sign-off).
+- 2026-11-30 — MAT-T360 consolidation: 10 open → done 0, superseded 0, wont-do 0, kept 10; spec: built 38, active 4, next milestones 3 stories (MS-142, online play verified, the finished product). See `docs/SPEC.md`.

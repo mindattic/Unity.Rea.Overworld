@@ -71,6 +71,10 @@ text and leaves the console open (for a capture of the prompt), both after `-ove
 `-overworld-gamepad <x>,<y>[,<control>...]` plugs in a virtual pad holding its left stick at (x, y) and those controls down (buttonSouth, buttonEast, buttonWest, buttonNorth, start, leftTrigger, rightTrigger) for the whole run, and logs the leader and the pack 1.5 seconds in;
 a scripted run never takes the real mouse.
 
+## Scope
+
+The complete product, every epic, feature and story built or still to come, is written down in [SPEC.md](SPEC.md): the faithful port is built, MS-82 (the current finish line in [RELEASE.md](RELEASE.md)) deploys and signs it off, and MS-142 proves its online mode between two machines, which finishes the product. Changes to gameplay are never in scope: fix bugs only.
+
 ## Why
 
 The original prototype tried a few things worth rebuilding properly:

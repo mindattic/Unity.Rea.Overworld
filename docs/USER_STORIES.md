@@ -167,3 +167,27 @@ updated: 2026-10-23
 | U.OVW-T114 | 2026-11-27 | feature | open | The owner plays the Release player end to end | — |
 | U.OVW-T115 | 2026-11-27 | chore | open | Play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release start to finish (walk the world, use items, run the quests, fight a battle, sleep) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Port bug fixes for each gap | — |
 | U.OVW-T116 | 2026-11-27 | chore | open | OWNER ACTION, not for agents: play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release end to end (walk the world, use items, run the quests, fight a battle, sleep) and sign off the faithful-port milestone, or file what is wrong | — |
+| U.OVW-T117 | 2026-11-27 | feature | wont-do | MS-82 check #2 (exists) fails: R:\MindAttic\Apps\Unity.Rea.Overworld\Release holds a player that launches | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| U.OVW-T118 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | f5f0c5e |
+| U.OVW-T119 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| U.OVW-T120 | 2026-11-30 | feature | closed | Engine-free core, data-driven numbers and every original file kept | built: MAT-T360 spec |
+| U.OVW-T121 | 2026-11-30 | feature | closed | Stories A1 to A3 | built: MAT-T360 spec |
+| U.OVW-T122 | 2026-11-30 | feature | closed | The 2007 world, moving through it, time and weather | built: MAT-T360 spec |
+| U.OVW-T123 | 2026-11-30 | feature | closed | World view, mouse movement, walls, the 2007 world and event boxes | built: MAT-T360 spec |
+| U.OVW-T124 | 2026-11-30 | feature | closed | The living clock, weather and resting | built: MAT-T360 spec |
+| U.OVW-T125 | 2026-11-30 | feature | closed | The party, items, quests, books, NPCs and the script language | built: MAT-T360 spec |
+| U.OVW-T126 | 2026-11-30 | feature | closed | Three heroes, their stats, equipment, sprite packs and game over | built: MAT-T360 spec |
+| U.OVW-T127 | 2026-11-30 | feature | closed | Pickups, inventory, quests, books and NPCs | built: MAT-T360 spec |
+| U.OVW-T128 | 2026-11-30 | feature | closed | The original's scripting language in the console | built: MAT-T360 spec |
+| U.OVW-T129 | 2026-11-30 | feature | closed | Battle mode, the ring menu, enemies and combat | built: MAT-T360 spec |
+| U.OVW-T130 | 2026-11-30 | feature | closed | Stories A18, A19, A28 and A29 | built: MAT-T360 spec |
+| U.OVW-T131 | 2026-11-30 | feature | closed | Interface, input, sound, settings, owner tooling and online | built: MAT-T360 spec |
+| U.OVW-T132 | 2026-11-30 | feature | closed | Messages, panels, gamepad, sound and window settings | built: MAT-T360 spec |
+| U.OVW-T133 | 2026-11-30 | feature | closed | Unfinished hooks, developer tools, headless launch and end-to-end verification | built: MAT-T360 spec |
+| U.OVW-T134 | 2026-11-30 | feature | closed | Online play on the shared kit | built: MAT-T360 spec |
+| U.OVW-T135 | 2026-11-30 | feature | open | Online play, already built (O opening the kit's NetFrontEnd, the host's world mirrored on clients (WorldMirror), local play unchanged), proven between two machines and released as 1.1 | — |
+| U.OVW-T136 | 2026-11-30 | feature | open | A host and a joining player on two machines play a full session by the original's rules | — |
+| U.OVW-T137 | 2026-11-30 | feature | open | As a player, I host the Release player on one PC and a friend joins from another, so we play Overworld together online. Acceptance: given two Windows Release players on different machines, when one hosts and the other joins, then both stay in the same game state through a full session; each gap found is filed as a fix task under this feature. | — |
+| U.OVW-T138 | 2026-11-30 | feature | open | As the owner, an online session plays by exactly the rules of local play, so the port stays faithful online. Acceptance: given the same inputs, when played locally and online, then outcomes match docs/RECONSTRUCTION.md; any difference is a bug, recorded and filed as a fix task. | — |
+| U.OVW-T139 | 2026-11-30 | feature | open | Fit and finish, docs current, players redeployed to R:, owner sign-off of the finished product | — |
+| U.OVW-T140 | 2026-11-30 | feature | open | As the owner, the 1.1 players are redeployed to R:\MindAttic\Apps\Unity.Rea.Overworld, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off). | — |
