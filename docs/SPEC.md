@@ -1,4 +1,4 @@
-﻿---
+---
 layer: spec
 status: living
 ---
@@ -10,9 +10,10 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+A **product** in `docs/ECOSYSTEM.md` (Games): a Unity.Rea faithful port; owner rule: fix bugs only, never change the gameplay.
 A Unity 6 rebuild of the owner's 2006 VB.NET / DirectX 9 *Overworld* prototype: a mouse-driven top-down adventure for a party of three, with a living clock, weather, a script language, quests, books and ring-menu battles, on the 2007 world.
 
-The finished product is the original prototype, faithfully reproduced (fix bugs only, never change the gameplay), shipped as Windows players on R:, with its online mode (clients mirror the host's world) proven between two machines.
+The finished product is the original prototype, faithfully reproduced (fix bugs only, never change the gameplay), shipped as Installed Windows players, with its online mode (clients mirror the host's world) proven between two machines.
 
 ## 2. Scope boundary
 ### 2.1 In the product
@@ -24,7 +25,7 @@ The finished product is the original prototype, faithfully reproduced (fix bugs 
 - Battle mode, the ring menu, enemies and attacks
 - Interface, gamepad, sound, window settings, developer tools
 - Online on the shared kit, clients drawing the host's world
-- Windows players on R:, headless launch
+- Installed Windows players, headless launch
 
 ### 2.2 Never in the product
 A request that lands here is closed wont-do, not filed as proposed.
@@ -213,22 +214,22 @@ Online play on the shared kit
 ### E6. Faithful port — U.OVW-T109 — MS-82
 Confirmed bugs fixed and a recorded Release play-through that matches the original
 
-#### F6.1 Port bug fixes — U.OVW-T110 — MS-82
+#### F6.1 Faithful play without bugs — U.OVW-T110 — MS-82
 Fix every confirmed bug without changing gameplay
 
 - **S6.1.1 Exhaustive bughunt** — U.OVW-T105 — MS-82 (task)
-  Hunt Unity.Rea.Overworld for real bugs (rooms, input, saves, edge cases) against docs/RECONSTRUCTION.md and fix every confirmed one without changing gameplay (owner rule: fix bugs only); any fix too big for this session goes to its own fix task under Port bug fixes
+  Hunt Unity.Rea.Overworld for real bugs (rooms, input, saves, edge cases) against docs/RECONSTRUCTION.md and fix every confirmed one without changing gameplay (owner rule: fix bugs only); any fix too big for this session goes to its own fix task under Faithful play without bugs
 
 #### F6.2 Release play-through — U.OVW-T111 — MS-82
 The deployed Release player played start to finish against RECONSTRUCTION
 
 - **S6.2.1 Release play-through** — U.OVW-T115 — MS-82 (task)
-  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release start to finish (walk the world, use items, run the quests, fight a battle, sleep) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Port bug fixes for each gap
+  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release start to finish (walk the world, use items, run the quests, fight a battle, sleep) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
 
 ### E7. Windows release — U.OVW-T112 — MS-82
 Players deployed on R: and the owner sign-off
 
-#### F7.1 Players on R: — U.OVW-T113 — MS-82
+#### F7.1 Installed Windows players — U.OVW-T113 — MS-82
 Debug and Release players deploy to R:\MindAttic\Apps and launch
 
 - **S7.1.1 Unity.Rea.Overworld on R:** — U.OVW-T108 — MS-82 (task)
@@ -261,14 +262,15 @@ Fit and finish, docs current, players redeployed to R:, owner sign-off of the fi
 Windows only. Remembers window, resolution and colour settings. Keyboard, mouse and gamepad. No accounts, no secrets.
 
 ## 6. Interfaces and dependencies
+- Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): engine kits: Unity.Shared (profiles, settings, headless mode) and Unity.Multiplayer (online host and join); shipping: the shared run menu. Installed players require Unity.Shared's stable package (MAU-T25); online play requires Unity.Multiplayer release 3 (UM-T98).
 Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (scripted-run screenshots); the shared run menu to deploy to R:. Nothing consumes it.
 
 ## 7. Release sequence
-1. **MS-82 — faithful playable port** (active, `docs/RELEASE.md`): U.OVW-T109 Faithful port (900), U.OVW-T112 Windows release (800). Bugs fixed, a recorded Release play-through, Windows players on R:, the owner's sign-off.
+1. **MS-82 — faithful playable port** (active, `docs/RELEASE.md`): U.OVW-T109 Faithful port (900), U.OVW-T112 Windows release (800). Bugs fixed, a recorded Release play-through, Installed Windows players, the owner's sign-off.
 2. **MS-142 — Unity.Rea.Overworld 1.1: online play verified** (planned, the finished product): U.OVW-T135 Online play verified (700), ending with polish and release (U.OVW-T139, 780). When it is reached, the product is finished.
 
 ## 8. Change log
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from the BIBLE, RECONSTRUCTION, charter, code and ticket history. Every built story is a closed ticket under a built epic. The one unbuilt capability the docs describe, the online mode (built, never proven between two machines), became planned milestone MS-142. For the owner: confirm that verifying online play is the right finish line. | MAT-T380 |
-
+| 2026-11-30 | MAT-T462 source-to-sea pass: 2 renamed (renamed to capabilities (features named for an install path or an activity), summaries stripped of paths, scripts and class names), 0 buckets dissolved, 7 requires added (2 cross-repo to the Unity platform kits), 0 platform re-points (the game already uses the owner kits; links make the order explicit) | MAT-T473 |
