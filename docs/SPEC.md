@@ -224,22 +224,22 @@ Fix every confirmed bug without changing gameplay
 The deployed Release player played start to finish against RECONSTRUCTION
 
 - **S6.2.1 Release play-through** — U.OVW-T115 — MS-82 (task)
-  Play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release start to finish (walk the world, use items, run the quests, fight a battle, sleep) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
+  Play the Release player from <Release folder>\Unity.Rea.Overworld start to finish (walk the world, use items, run the quests, fight a battle, sleep) against docs/RECONSTRUCTION.md, record the run and its evidence in RECONSTRUCTION.md, and file a fix task under Faithful play without bugs for each gap
 
 ### E7. Windows release — U.OVW-T112 — MS-82
-Players deployed on R: and the owner sign-off
+Release player deployed and the owner sign-off
 
 #### F7.1 Installed Windows players — U.OVW-T113 — MS-82
-Debug and Release players deploy to R:\MindAttic\Apps and launch
+The Release player deploys to the Release folder and launches
 
-- **S7.1.1 Unity.Rea.Overworld on R:** — U.OVW-T108 — MS-82 (task)
-  Unity.Rea.Overworld: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Development (Debug) and Release Windows players land and start at R:\MindAttic\Apps\Unity.Rea.Overworld\Debug and \Release; repoint anything in the repo still naming an old build path. Outcome: both players exist under R: and launch
+- **S7.1.1 Unity.Rea.Overworld deployed** — U.OVW-T108 — MS-82 (task)
+  Unity.Rea.Overworld: adopt (or confirm) the shared run menu over deploy-lib.ps1 Publish-Unity, run Redeploy, and confirm the Release Windows player lands and starts at <Release folder>\Unity.Rea.Overworld; repoint anything in the repo still naming an old build path. Outcome: the Release player exists there and launches
 
 #### F7.2 Owner sign-off — U.OVW-T114 — MS-82
 The owner plays the Release player end to end
 
 - **S7.2.1 Owner plays Release** — U.OVW-T116 — MS-82 (task)
-  OWNER ACTION, not for agents: play the Release player from R:\MindAttic\Apps\Unity.Rea.Overworld\Release end to end (walk the world, use items, run the quests, fight a battle, sleep) and sign off the faithful-port milestone, or file what is wrong
+  OWNER ACTION, not for agents: play the Release player from <Release folder>\Unity.Rea.Overworld end to end (walk the world, use items, run the quests, fight a battle, sleep) and sign off the faithful-port milestone, or file what is wrong
 
 ### E8. Online play verified — U.OVW-T135 — MS-142
 Online play, already built (O opening the kit's NetFrontEnd, the host's world mirrored on clients (WorldMirror), local play unchanged), proven between two machines and released as 1.1
@@ -253,17 +253,17 @@ A host and a joining player on two machines play a full session by the original'
   As the owner, an online session plays by exactly the rules of local play, so the port stays faithful online. Acceptance: given the same inputs, when played locally and online, then outcomes match docs/RECONSTRUCTION.md; any difference is a bug, recorded and filed as a fix task.
 
 #### F8.2 Polish and release 1.1 — U.OVW-T139 — MS-142
-Fit and finish, docs current, players redeployed to R:, owner sign-off of the finished product
+Fit and finish, docs current, Release player redeployed, owner sign-off of the finished product
 
 - **S8.2.1 Redeploy, docs current, sign-off** — U.OVW-T140 — MS-142 (after U.OVW-T138)
-  As the owner, the 1.1 players are redeployed to R:\MindAttic\Apps\Unity.Rea.Overworld, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off).
+  As the owner, the 1.1 Release player is redeployed to <Release folder>\Unity.Rea.Overworld, docs/overview.md, BIBLE and RECONSTRUCTION describe the online mode as verified, and I sign off the finished product. Acceptance: given the redeployed Release player, when the owner plays local and online sessions, then the owner signs off or files what is wrong (owner action for the sign-off).
 
 ## 5. Non-functional requirements
 Windows only. Remembers window, resolution and colour settings. Keyboard, mouse and gamepad. No accounts, no secrets.
 
 ## 6. Interfaces and dependencies
 - Platform repos used, by concern (`docs/ECOSYSTEM.md` §2.1): engine kits: Unity.Shared (profiles, settings, headless mode) and Unity.Multiplayer (online host and join); shipping: the shared run menu. Installed players require Unity.Shared's stable package (MAU-T25); online play requires Unity.Multiplayer release 3 (UM-T98).
-Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (scripted-run screenshots); the shared run menu to deploy to R:. Nothing consumes it.
+Unity 6 with URP and the Input System; com.mindattic.unity.shared; Unity.Multiplayer and MindAttic Components (online); com.mindattic.media.capture (scripted-run screenshots); the shared run menu to deploy to the Release folder. Nothing consumes it.
 
 ## 7. Release sequence
 1. **MS-82 — faithful playable port** (active, `docs/RELEASE.md`): U.OVW-T109 Faithful port (900), U.OVW-T112 Windows release (800). Bugs fixed, a recorded Release play-through, Installed Windows players, the owner's sign-off.
