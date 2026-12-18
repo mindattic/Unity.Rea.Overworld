@@ -281,6 +281,7 @@ namespace MindAttic.Overworld.Runtime
             var darkWoods = Content.PlayableWorld?.Events.FirstOrDefault(ev => ev.Name == "Entering Dark Woods");
             Audio = OverworldAudio.Create(Content.Audio, game, Party, darkWoods);
             Audio.transform.SetParent(transform, false);
+            OverworldSfx.Create(game, Content.Audio.EffectVolume).transform.SetParent(transform, false);
             // The developer tools (U.OVW-T47): off as shipped; -overworld-developer turns them on.
             InstallDeveloper(args, game);
             // The gamepad (U.OVW-US-A21): on from the start, J turns it off and on; -overworld-gamepad scripts a virtual pad.
@@ -313,6 +314,11 @@ namespace MindAttic.Overworld.Runtime
             var windowTested = ApplyScriptedFullScreenTest(args);
             var packed2 = ApplyScriptedSpritePack(args, game);
             if (scripted.HasValue || scriptedView || recalled || party || vitals || rested || picked || packed || typed || quested || read || weathered || battled || shown || soundTested || windowTested || packed2 || seeded || capture != null) Input.UseDevices = false;
+            if (OverworldTour.Requested(args))
+            {
+                Input.UseDevices = false;
+                OverworldTour.Create(this);
+            }
 
             // frmMain showed a random loading picture while the engine loaded; real play holds it a moment, scripted runs
             // skip it unless -overworld-loading asks for it.
