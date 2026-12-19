@@ -2,7 +2,7 @@
 # Unity.Rea.Overworld
 
 <!-- mindattic:showcase -->
-**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/unity-rea-overworld/)**
+[![Unity.Rea.Overworld tour](https://mindattic.com/projects/unity-rea-overworld/shots/unity-rea-overworld-shot-00.jpg)](https://mindattic.com/projects/unity-rea-overworld/)
 <!-- /mindattic:showcase -->
 
 Reverse-engineered rebuild in Unity 6 of Overworld, a VB.NET/DirectX top-down overworld RPG engine prototype
