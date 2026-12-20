@@ -200,3 +200,12 @@ updated: 2026-10-23
 | U.OVW-T147 | 2026-12-03 | chore | closed | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | 8263372 |
 | U.OVW-T148 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
 | U.OVW-T149 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.OVW-T150 | 2026-12-03 | fix | closed | Use the Release folder: one flat Release deploy, no C:\Apps or Debug/Release paths (MAT-T550) | 15376bc |
+| U.OVW-T151 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.OVW-T152 | 2026-12-17 | feature | closed | App icon in assets (icon.ico, icon.png, icon-1024.png), drawn by MindAttic.Agency shared/make-app-icon.ps1; part of MAT-T703 | d2605e0 |
+| U.OVW-T153 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.OVW-T154 | 2026-12-17 | feature | open | Intake works as one: wire its features together and prove the epic's acceptance end to end | — |
+| U.OVW-T155 | 2026-12-17 | feature | closed | Player icon set to Assets/icon-1024.png (Player Settings > Icon, every Standalone size), so the built game stops showing Unity's default icon; part of MAT-T703 | c707d3d |
+| U.OVW-T156 | 2026-12-17 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
+| U.OVW-T157 | 2026-12-18 | feature | closed | Tour flag (tour): a self-playing showcase that walks and runs the party, cycles weather and leaders, takes the battle stance and uses the ring, opens inventory, quick bar, quest and hero screens and a book, looping, with run.ps1 Tour; synthesized SFX for ring, screens, inventory, items, gold, quests, books, hits, spells, leader, weather, pause and sleep | 0b17687 |
+| U.OVW-T158 | 2026-12-18 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
